@@ -34,7 +34,7 @@ Don't be afraid to start exercising. The HellSchedule will be with you.
 * Application Service - Android Studio
 * Reading body info - Optical character recognition(OCR)
 * Detect user's GPS - Google Location Services API
-* Store User's info and exercise in DB - mySQL
+* Store User's info and exercise in DB - DB Browser || Firebase
 * Collect Data (walkway, body type, etc.) - from https://www.data.go.kr/[Data Portal]
 
 # Developer
