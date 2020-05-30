@@ -10,6 +10,8 @@
 
 ***
 
+###  **2020.05.04**
+
 ![2](https://user-images.githubusercontent.com/44600584/83322961-55699b80-a296-11ea-8435-42025b4175c6.jpg)
 
 * **Fragment System Design**
@@ -18,17 +20,11 @@
 
 ***
 
-###  **2020.05.04**
+###  **2020.05.11**
 
 * **Implementing Bottom Navigation**
 
 * **Interlock Main Activity with Bottom Navigation**
-
-***
-
-###  **2020.05.11**
-
-* **Implementing Navigation Drawer**
 
 ***
 
