@@ -1,3 +1,62 @@
 # Discussion Result
 
 ###  **2020.04.27**
+
+![1](https://user-images.githubusercontent.com/44600584/83322355-e12cf900-a291-11ea-80c4-0ad7aca39349.jpg)
+
+* **Main structure design**
+
+* **Implementing Main Activity**
+
+***
+
+![2](https://user-images.githubusercontent.com/44600584/83322961-55699b80-a296-11ea-8435-42025b4175c6.jpg)
+
+* **Fragment System Design**
+
+* **Interlock Main Activity with Fragment**
+
+***
+
+###  **2020.05.04**
+
+* **Implementing Bottom Navigation**
+
+* **Interlock Main Activity with Bottom Navigation**
+
+***
+
+###  **2020.05.11**
+
+* **Implementing Navigation Drawer**
+
+***
+
+### **2020.05.18**
+
+* **Implementing Navigation Drawer**
+
+* **Interlock Main Activity with Navigation Drawer**
+
+***
+
+### **2020.05.24**
+
+![3](https://user-images.githubusercontent.com/44600584/83323049-24d63180-a297-11ea-8546-c742f9ce00b3.png)
+
+* **Making a DataBase**
+
+* **DB interlock simulation**
+
+***
+
+### **2020.05.30**
+
+![4](https://user-images.githubusercontent.com/44600584/83323176-fad13f00-a297-11ea-8f2b-fe026460dd2c.jpg)
+
+* **Write Term Project Report**
+
+* **Implementing Web View**
+
+* **YouTube Linkage Work**
+
