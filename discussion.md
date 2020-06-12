@@ -78,5 +78,15 @@
 
 * **Design Development Info Page**
 
+***
+
+### **2020.06.09 Feedback**
+
+* **You don't need OCR -> OCR Fragment modify**
+
+* **You need to modify app's design -> We use row chroma color**
+
+* **Pay attention to the function of recommended exercise ->**
+
 
 ***
