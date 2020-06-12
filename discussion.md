@@ -57,3 +57,26 @@
 * **YouTube Linkage Work**
 
 ***
+
+### **2020.06.06**
+
+
+* **Implementing Splash Screen (Loading Screen)**
+
+* **Implementing Timer Function**
+
+* **Implementing Search Bar**
+
+***
+
+### **2020.06.08**
+
+
+* **Design Trail Fragment**
+
+* **Implementing SharedPreferences(BMI)**
+
+* **Design Development Info Page**
+
+
+***
