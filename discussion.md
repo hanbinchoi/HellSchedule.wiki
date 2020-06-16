@@ -82,11 +82,24 @@
 
 ### **2020.06.09 Feedback**
 
-* **You don't need OCR -> OCR Fragment modify**
+* **You don't need OCR -> We have to OCR Fragment modify**
 
 * **You need to modify app's design -> We use row chroma color**
 
-* **Pay attention to the function of recommended exercise ->**
+* **Pay attention to the function of recommended exercise -> Making exercise routine by person's body type.**
+
+
+***
+
+### **2020.06.15**
+
+* **OCR Fragment modify**
+
+* **Modify app design**
+
+* **Design Diet Fragment**
+
+* **Implementing Feedback Function**
 
 
 ***
