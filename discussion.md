@@ -93,11 +93,11 @@
 
 ### **2020.06.15**
 
-* **OCR Fragment modify**
+* **Delete OCR Function & Implementing BMI Calculator **
 
-* **Modify app design**
+* **Change Toolbar color to reduce eye fatigue (use chroma color)**
 
-* **Design Diet Fragment**
+* **Implementing Diet Fragment (Calorie Calculator, Recommendation of diet by body type)**
 
 * **Implementing Feedback Function**
 
