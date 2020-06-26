@@ -93,13 +93,26 @@
 
 ### **2020.06.15**
 
-* **Delete OCR Function & Implementing BMI Calculator **
+* **Delete OCR Function & Implementing BMI Calculator**
 
 * **Change Toolbar color to reduce eye fatigue (use chroma color)**
 
 * **Implementing Diet Fragment (Calorie Calculator, Recommendation of diet by body type)**
 
 * **Implementing Feedback Function**
+
+
+### **2020.06.22**
+
+* **Design User Guide**
+
+* **Interlock Git with Application**
+
+* **Implementing Recommendation for Exercise**
+
+* **Testing**
+
+* **Making Demo Video & Presentation**
 
 
 ***
