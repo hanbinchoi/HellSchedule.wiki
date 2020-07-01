@@ -127,4 +127,6 @@
 
 * **So, We added Help menu to show sites that helped and referenced developing app.**
 
+![KakaoTalk_20200701_191045730](https://user-images.githubusercontent.com/44600584/86234094-60835480-bbd1-11ea-9d5d-3b75c449b7b1.png)
+
 ***
