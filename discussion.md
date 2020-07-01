@@ -3,8 +3,8 @@
 ###  **2020.04.27**
 
 ![1](https://user-images.githubusercontent.com/44600584/83322355-e12cf900-a291-11ea-80c4-0ad7aca39349.jpg)
-[![예제](http://img.youtube.com/vi/RlQEoJaLQRA/0.jpg)](https://youtu.be/RlQEoJaLQRA?t=0s) 
-![예제](https://user-images.githubusercontent.com/44600584/85828246-e878f100-b7c2-11ea-9128-46a620f43d52.PNG)
+[![예제](https://user-images.githubusercontent.com/44600584/85828246-e878f100-b7c2-11ea-9128-46a620f43d52.PNG)](https://www.youtube.com/watch?v=aSmuxdxUXjU&feature=youtu.be) 
+
 
 * **Main structure design**
 
