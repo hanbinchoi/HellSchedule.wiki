@@ -119,3 +119,12 @@
 
 ***
 
+### **2020.07.01**
+
+* **AFTER Mobile Programming Presentation Announcement**
+
+* **We accepted feedback that it would be good to specify a site for reference to the data.**
+
+* **So, We added Help menu to show sites that helped and referenced developing app.**
+
+***
